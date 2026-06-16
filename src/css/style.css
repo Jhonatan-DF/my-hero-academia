@@ -40,9 +40,11 @@
 }
 
 .item .fruit {
-    width: 90%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 60%;
     position: absolute;
-    top: 0;
     z-index: 3;
 }
 
@@ -88,4 +90,19 @@
 
 #next {
     right: 10px;
+}
+
+@keyframes toActive {
+    from {
+        top: 100%;
+        opacity: 0;
+    }
+}
+
+.item.active img.fruit {
+    animation: toActive 2s ease-out 1;
+}
+
+.item.active .title {
+    animation: toActive 2s ease-out 1;
 }
