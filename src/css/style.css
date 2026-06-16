@@ -1,0 +1,91 @@
+.item {
+    display: none;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    position: absolute;
+    overflow: hidden;
+
+}
+
+.item.active {
+    display: block;
+}
+
+.fundo1 {
+    background-color: #ea3d41;
+}
+
+.fundo2 {
+    background-color: #2ecc71;
+}
+
+.fundo3 {
+    background-color: #e7a043;
+}
+
+.item .title {
+    font-size: 12em;
+    color: #fff;
+    font-weight: bold;
+    text-align: center;
+    font-family: 'Arial', sans-serif;
+
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+}
+
+.item .fruit {
+    width: 90%;
+    position: absolute;
+    top: 0;
+    z-index: 3;
+}
+
+.item .refri {
+    width: 600px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 2;
+}
+
+#prev,
+#next {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 2em;
+    color: #fff;
+    width: 50px;
+    height: 50px;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 10px;
+    cursor: pointer;
+    z-index: 4;
+    border-radius: 90%;
+    border: 1px solid transparent;
+    transition: background-color 0.3s, border-color 0.3s;
+}
+
+#prev:hover,
+#next:hover {
+    background-color: #fff;
+    color: #000;
+}
+
+#prev {
+    left: 10px;
+}
+
+#next {
+    right: 10px;
+}
