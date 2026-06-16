@@ -1,0 +1,29 @@
+@media (max-width: 768px) {
+    .item .title {
+        font-size: 6em;
+    }
+
+    .item .fruit {
+        width: 50%;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    .item .refri {
+        width: 300px;
+    }
+}
+
+@media (max-width: 480px) {
+    .item .title {
+        font-size: 3rem;
+    }
+
+    .item .fruit {
+        width: 40%;
+    }
+
+    .item .refri {
+        width: 150px;
+    }
+}
