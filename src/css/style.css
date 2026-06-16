@@ -11,6 +11,7 @@ main:after {
             rgba(0, 0, 0, 1) 90%);
 }
 
+
 .item {
     display: none;
     width: 100%;
@@ -19,8 +20,6 @@ main:after {
     left: 0;
     position: absolute;
     overflow: hidden;
-    z-index: -1;
-
 }
 
 .item.active {
